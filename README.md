@@ -30,14 +30,14 @@ Users should be able to:
 
 ### Screenshot
 
-![Solution Screenshot](./screenshot.png)
+![Solution Screenshot](./images/preview.png)
 
 > **Note**: Add your local screenshot path above to display your project image.
 
 ### Links
 
-- **Solution URL:** [GitHub Repository](https://github.com/BahaaMedhat1/interactive-rating-component)
-- **Live Site URL:** [Live Preview Link](https://bahaamedhat1.github.io/interactive-rating-component/)
+- **Solution URL:** [GitHub Repository](https://github.com/BahaaMedhat1/Interactive-Rate-Component)
+- **Live Site URL:** [Live Preview Link](https://bahaamedhat1.github.io/Interactive-Rate-Component/)
 
 ---
 
