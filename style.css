@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --orange: hsl(25, 97%, 53%);
+  --white: hsl(0, 0%, 100%);
+  --lightGrey: hsl(217, 12%, 63%);
+  --mediumGrey: hsl(216, 12%, 54%);
+  --mediumGreyOp: hsla(216, 12%, 54%, 0.2);
+  --darkBlue: hsl(213, 19%, 18%);
+  --veryDarkBlue: hsl(216, 12%, 8%);
+  --bodyCopy: 15px;
+  --mobile: 375px;
+  --desktop: 1440px;
+  --light: 400;
+  --bold: 700;
+}
+
+.hidden {
+  display: none;
+}
+
+li {
+  list-style: none;
+}
+body {
+  background-color: var(--veryDarkBlue);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.app,
+.thank-state {
+  max-width: 450px;
+  height: 450px;
+  background-color: var(--darkBlue);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.app img {
+  background-color: var(--mediumGreyOp);
+  border-radius: 50%;
+  padding: 1rem;
+}
+
+.app h1 {
+  font-weight: var(--bold);
+  color: var(--white);
+  margin: 20px 0;
+}
+
+p {
+  font-size: 16px;
+  color: var(--lightGrey);
+  font-weight: var(--light);
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+.app .rating-numbers {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app .rating-numbers .rating-number {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--mediumGreyOp);
+  border-radius: 50%;
+  color: var(--white);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.app .rating-numbers .rating-number:hover {
+  background-color: var(--mediumGrey);
+}
+
+.app .rating-numbers .rating-number.active {
+  background-color: var(--orange);
+}
+
+.app button {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--orange);
+  border-radius: 30px;
+  border: none;
+  color: var(--darkBlue);
+  letter-spacing: 1.5px;
+  font-weight: var(--bold);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.app button:hover {
+  background-color: var(--white);
+}
+
+.thank-state {
+  text-align: center;
+}
+
+.thank-state img {
+  width: 200px;
+}
+
+.thank-state .message {
+  color: var(--orange);
+  background-color: var(--mediumGreyOp);
+  padding: 5px;
+  border-radius: 2rem;
+  width: 75%;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+.thank-state h2 {
+  color: var(--white);
+}
